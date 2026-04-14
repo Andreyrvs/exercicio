@@ -2,11 +2,12 @@
 // contexto - Sistema de Clínica Médica
 public class Main {
     Agenda agenda;
+    // consulta
     Consulta consulta;
     Paciente paciente;
     public static void main(String[] args) throws Exception {
 
-        
+
         Agenda agenda = new Agenda("Clínica Saúde & vida", 10,0);
         Paciente andrey = new Paciente("Andrey", "977.516.410-96", 27, "PARTICULAR");
         Paciente adrian = new Paciente("Adrian", "314.086.680-17", 22, "BRADESCO");
